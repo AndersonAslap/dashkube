@@ -71,7 +71,7 @@ metadata:
   labels:
     app: dashkube
 spec:
-  type: ClusterIP
+  type: LoadBalancer
   selector:
     app: dashkube
   ports:
