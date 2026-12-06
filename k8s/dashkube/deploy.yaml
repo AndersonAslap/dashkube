@@ -5,7 +5,7 @@ metadata:
   labels:
     app: dashkube
 spec:
-  replicas: 4
+  replicas: 1
   selector:
     matchLabels:
       app: dashkube
